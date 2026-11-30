@@ -43,7 +43,7 @@ workflows:
         - 'step-security/harden-runner@v2.23.0'
     '.github/workflows/validate-licenses.yml':
         - 'actions/checkout@v7.0.1'
-        - 'embarkstudios/cargo-deny-action@v2.1.4'
+        - 'embarkstudios/cargo-deny-action@v2.1.5'
         - 'step-security/harden-runner@v2.23.0'
 dependencies:
     'actions/cache@caa296126883cff596d87d8935842f9db880ef25':
@@ -115,9 +115,9 @@ dependencies:
         commit: 'sha1-39008827e6b4319a349e9a42dfc90579dd25f1ca'
         owner_id: 1940490
         repo_id: 260749683
-    'embarkstudios/cargo-deny-action@v2.1.4':
-        ref: 'v2.1.4'
-        commit: 'sha1-81891abc19297b21343b15ef67dc61e4aea74fda'
+    'embarkstudios/cargo-deny-action@v2.1.5':
+        ref: 'v2.1.5'
+        commit: 'sha1-bb119f768ea239e765aeaef5769558d4f21213aa'
         owner_id: 44887257
         repo_id: 228054692
     'github/codeql-action@v4.39.5':
