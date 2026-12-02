@@ -10,7 +10,7 @@
   "plugins": [
     "https://plugins.dprint.dev/dockerfile-0.3.2.wasm",
     "npm:@dprint/json@0.26.0",
-    "npm:@dprint/markdown@0.29.0",
+    "npm:@dprint/markdown@0.29.1",
     "npm:@dprint/toml@0.10.0"
   ]
 }
